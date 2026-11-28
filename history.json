@@ -1,0 +1,859 @@
+{
+  "title": "The history of honey",
+  "tagline": "Over 9,000 years from beeswax in the first farm pots to a dance decoded, a hexagon proved and a hive that opens like a drawer.",
+  "intro": "People took honey from wild bees long before they kept any. Stone Age painters, Egyptian temple artists, Greek philosophers and Roman poets all watched bees, and all got some of it right. For thousands of years, a hive was a basket and honey meant breaking the nest. Then, within about 40 years in the 1800s, keepers learned the bee space, wax foundation and the extractor. In the 1900s, science caught up with the bees: an enzyme, a dance language, and a proof of why the cells are hexagons.",
+  "eras": [
+    {
+      "id": "hunt",
+      "name": "Hunters and the first keepers",
+      "from": -7000,
+      "to": -1000,
+      "color": "#ffb830",
+      "summary": "Wild nests are robbed in cave paintings, and wax turns up in the first farm pots. By about 2400 BCE Egyptian keepers work hives."
+    },
+    {
+      "id": "ancient",
+      "name": "Honey in the ancient world",
+      "from": -1600,
+      "to": 1500,
+      "color": "#c49bff",
+      "summary": "Honey is medicine, offering and sweetener. Greek and Roman writers watch bees and get some facts right, and a king that was a queen wrong."
+    },
+    {
+      "id": "looking",
+      "name": "Looking closer",
+      "from": 1600,
+      "to": 1800,
+      "color": "#6fb6ff",
+      "summary": "Microscopes and glass hives show who does what. The king is found to be a mother, and bees cross the Atlantic."
+    },
+    {
+      "id": "frame",
+      "name": "Frames, foundation and the extractor",
+      "from": 1845,
+      "to": 1870,
+      "color": "#5ce1a9",
+      "summary": "Dzierzon and Langstroth make hives you can open. Wax sheets and the extractor mean honey without wrecking the comb."
+    },
+    {
+      "id": "decode",
+      "name": "Decoding the hive",
+      "from": 1913,
+      "to": 1973,
+      "color": "#ff7a59",
+      "summary": "An enzyme, an antiseptic and a dance language are worked out. Von Frisch wins a Nobel Prize."
+    },
+    {
+      "id": "now",
+      "name": "New science, new threats",
+      "from": 1987,
+      "to": 2016,
+      "color": "#f0a91f",
+      "summary": "A proof for the hexagon, radar for the dance and a genome for the bee. The varroa mite and colony collapse put the bees under pressure."
+    }
+  ],
+  "events": [
+    {
+      "year": -7000,
+      "date": "c. 7000 BCE",
+      "era": "hunt",
+      "art": "plate",
+      "key": true,
+      "title": "Beeswax in the oldest farm pots",
+      "who": "Early Neolithic farmers",
+      "where": "Anatolia, with later finds across Europe, the Near East and North Africa",
+      "country": "Türkiye",
+      "text": "A study of more than 6,400 ancient pots found beeswax residues in many of them. The oldest come from Anatolia, about 9,000 years ago. Farmers used wax and honey long before anyone kept hives.",
+      "why": "Wax in a pot is hard evidence that people sought out bees, not only honey.",
+      "box": "comb",
+      "sources": [
+        8,
+        0
+      ]
+    },
+    {
+      "year": -6000,
+      "date": "c. 6000 BCE or earlier",
+      "era": "hunt",
+      "art": "mountain",
+      "title": "A hunter robs a wild nest on a cliff",
+      "who": "Unknown Mesolithic or Neolithic artists",
+      "where": "Cuevas de la Araña, Valencia, Spain",
+      "country": "Spain",
+      "text": "A rock painting in eastern Spain shows a figure on ropes or a ladder, reaching into a nest while bees swarm around. It is often called about 8,000 years old, but rock art is hard to date and the age is uncertain.",
+      "why": "It is among the oldest pictures of people taking honey from wild bees.",
+      "sources": [
+        11,
+        0
+      ]
+    },
+    {
+      "year": -2425,
+      "date": "c. 2450–2400 BCE",
+      "era": "hunt",
+      "art": "building",
+      "key": true,
+      "title": "The first picture of beekeeping",
+      "who": "Artists of King Nyuserre",
+      "where": "Sun temple at Abu Gorab, near Cairo, Egypt",
+      "country": "Egypt",
+      "text": "A stone relief shows keepers working at a row of horizontal hives. They smoke the bees, take out the honey, and fill sealed jars. Sources date the temple to about 2450 to 2400 BCE. It is the earliest known picture of beekeeping.",
+      "why": "It shows that people were keeping bees in hives, not only robbing wild nests, over 4,000 years ago.",
+      "box": "hives",
+      "sources": [
+        1,
+        0
+      ]
+    },
+    {
+      "year": -1550,
+      "date": "c. 1550 BCE",
+      "era": "ancient",
+      "art": "scroll",
+      "title": "Honey in a medical papyrus",
+      "who": "Egyptian physicians",
+      "where": "Thebes, Egypt",
+      "country": "Egypt",
+      "text": "The Ebers Papyrus, a medical text of about 1550 BCE, uses honey in many remedies, especially salves for wounds. Egyptians also left jars of honey in tombs as offerings.",
+      "why": "Honey was medicine as well as food from the start, a use that modern studies still look at.",
+      "sources": [
+        0,
+        9
+      ]
+    },
+    {
+      "year": -350,
+      "date": "c. 350 BCE",
+      "era": "ancient",
+      "art": "quill",
+      "title": "Aristotle watches the bees",
+      "who": "Aristotle",
+      "where": "Greece",
+      "country": "Greece",
+      "text": "In his History of Animals, Aristotle describes how bees collect and make honey and wax. He notices that a bee keeps to one kind of flower on a trip. He believed the leader of the hive was a king, a mistake that stood for two thousand years.",
+      "why": "He set the questions people asked about bees until microscopes arrived.",
+      "sources": [
+        23,
+        0
+      ]
+    },
+    {
+      "year": -29,
+      "date": "c. 29 BCE",
+      "era": "ancient",
+      "art": "leaf",
+      "title": "Virgil sings of bees",
+      "who": "Virgil",
+      "where": "Rome, Italy",
+      "country": "Italy",
+      "text": "Book 4 of the Georgics, finished about 29 BCE, is a poem on keeping bees: where to place hives, how to feed them, and how to restore a lost swarm.",
+      "why": "It shows how much ordinary Roman farmers knew about bees.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 77,
+      "date": "c. 77 CE",
+      "era": "ancient",
+      "art": "scroll",
+      "title": "Pliny collects what is known",
+      "who": "Pliny the Elder",
+      "where": "Rome, Italy",
+      "country": "Italy",
+      "text": "Pliny's Natural History gathers Roman knowledge of bees, honey and wax in book 11, from hive building to uses of honey. Some of it is true and much is folklore.",
+      "why": "It carried the ancient world's bee lore into the Middle Ages.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 340,
+      "date": "c. 340 CE",
+      "era": "ancient",
+      "art": "compass",
+      "key": true,
+      "title": "Pappus wonders about the hexagon",
+      "who": "Pappus of Alexandria",
+      "where": "Alexandria, Egypt",
+      "country": "Egypt",
+      "text": "In his Mathematical Collection, Pappus says bees choose the hexagon because, among the shapes that tile a floor, it holds the most honey for the same amount of wax. He gave an argument but no proof.",
+      "why": "He posed the problem that mathematicians would take about 1,700 years to settle.",
+      "box": "comb",
+      "sources": [
+        22,
+        7
+      ]
+    },
+    {
+      "year": 1500,
+      "date": "before 1500 CE",
+      "era": "ancient",
+      "art": "leaf",
+      "title": "The Maya keep stingless bees",
+      "who": "Maya beekeepers",
+      "where": "Yucatán, Mexico",
+      "country": "Mexico",
+      "text": "Long before honeybees reached the Americas, the Maya kept the stingless bee Melipona beecheii in hollow log hives, sealed with stone discs. The tradition is old and the start date is uncertain. Some keepers still carry it on.",
+      "why": "Honey was a food, a medicine and an offering in a bee culture with no sting and no European link.",
+      "sources": [
+        20
+      ]
+    },
+    {
+      "year": 1609,
+      "date": "1609",
+      "era": "looking",
+      "art": "quill",
+      "title": "The king is a queen",
+      "who": "Charles Butler",
+      "where": "Hampshire, England",
+      "country": "England",
+      "text": "Butler's book The Feminine Monarchie argues that the ruler of the hive is female, and describes drone and worker as well. He even wrote down bee music, which he took for a call between bees.",
+      "why": "It was the first English book on bees to say the leader was a queen.",
+      "sources": [
+        31,
+        0
+      ]
+    },
+    {
+      "year": 1622,
+      "date": "1622",
+      "era": "looking",
+      "art": "boat",
+      "title": "Honeybees cross the Atlantic",
+      "who": "English settlers",
+      "where": "Virginia, North America",
+      "country": "United States",
+      "text": "Honeybees were brought to Virginia in 1622. The Americas had no honeybees of the genus Apis before. Wild colonies spread west faster than settlers, and Native peoples called them the white man's fly.",
+      "why": "Almost all the honeybees in America today descend from that move.",
+      "sources": [
+        13,
+        0
+      ]
+    },
+    {
+      "year": 1670,
+      "date": "c. 1669–1673",
+      "era": "looking",
+      "art": "lens",
+      "key": true,
+      "title": "A dissection shows the queen's eggs",
+      "who": "Jan Swammerdam",
+      "where": "Amsterdam, Dutch Republic",
+      "country": "Netherlands",
+      "text": "Using a microscope, Swammerdam cut open the 'king' and found ovaries. The ruler of the colony was a mother, not a king. His findings were published after his death.",
+      "why": "It overturned Aristotle and made a hive a family.",
+      "sources": [
+        19,
+        0
+      ]
+    },
+    {
+      "year": 1789,
+      "date": "1789",
+      "era": "looking",
+      "art": "eye",
+      "key": true,
+      "title": "The blind naturalist and the leaf hive",
+      "who": "François Huber, with his assistant François Burnens",
+      "where": "Geneva, Switzerland",
+      "country": "Switzerland",
+      "text": "Huber lost his sight in youth and worked through his assistant Burnens. They built a hive of hinged frames that opened like the pages of a book, and so could watch what bees did inside. They saw how workers build comb and how the queen mates in flight.",
+      "why": "It was a step toward the movable frame.",
+      "sources": [
+        18,
+        0
+      ]
+    },
+    {
+      "year": 1845,
+      "date": "1845",
+      "era": "frame",
+      "art": "flask",
+      "title": "Drones come from unfertilised eggs",
+      "who": "Johann Dzierzon",
+      "where": "Silesia (now Poland)",
+      "country": "Poland",
+      "text": "Dzierzon, a priest, proposed that drones hatch from unfertilised eggs and workers from fertilised ones. It was ridiculed at first and later confirmed.",
+      "why": "It showed how the queen controls the make-up of the colony.",
+      "sources": [
+        17
+      ]
+    },
+    {
+      "year": 1848,
+      "date": "1848",
+      "era": "frame",
+      "art": "gear",
+      "title": "Grooves for hanging combs",
+      "who": "Johann Dzierzon",
+      "where": "Silesia (now Poland)",
+      "country": "Poland",
+      "text": "Dzierzon added grooves in the side walls of the hive to hang bars of comb. The grooves were about 8 mm wide, close to the gap bees leave open. Combs could now be taken out, though they were often still stuck in place.",
+      "why": "It was a half-step to the movable-frame hive.",
+      "sources": [
+        17,
+        2
+      ]
+    },
+    {
+      "year": 1851,
+      "date": "1851 (patent 5 October 1852)",
+      "era": "frame",
+      "art": "gear",
+      "key": true,
+      "title": "The bee space and the movable-frame hive",
+      "who": "Lorenzo Langstroth",
+      "where": "Philadelphia, United States",
+      "country": "United States",
+      "text": "Langstroth, a clergyman, found that bees leave a gap of about 6 to 9 mm clear: narrower is glued shut, wider is built over. He built frames that leave that gap, so each lifts out cleanly. He patented the hive on 5 October 1852, setting 3/8 inch as the upper limit.",
+      "why": "It let keepers take honey without destroying the comb or the colony.",
+      "box": "hives",
+      "sources": [
+        2,
+        3
+      ]
+    },
+    {
+      "year": 1853,
+      "date": "1853",
+      "era": "frame",
+      "art": "scroll",
+      "title": "A manual for the new hive",
+      "who": "Lorenzo Langstroth",
+      "where": "United States",
+      "country": "United States",
+      "text": "Langstroth published Langstroth on the Hive and the Honey-Bee, a manual for the new way of keeping bees. It spread his hive across America and Europe.",
+      "why": "It turned an invention into a trade.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "year": 1857,
+      "date": "1857",
+      "era": "frame",
+      "art": "plate",
+      "title": "Sheets of wax to start the comb",
+      "who": "Johannes Mehring",
+      "where": "Frankenthal, Germany",
+      "country": "Germany",
+      "text": "Mehring pressed beeswax into sheets printed with the base of a cell. Bees draw the walls from the sheet, which saves them wax and keeps combs neat and straight.",
+      "why": "Since bees spend a lot of honey on wax, foundation raised the yield of honey.",
+      "box": "comb",
+      "sources": [
+        32,
+        16
+      ]
+    },
+    {
+      "year": 1865,
+      "date": "1865",
+      "era": "frame",
+      "art": "gear",
+      "title": "The honey extractor",
+      "who": "Franz Hruschka",
+      "where": "Italy (Venice region)",
+      "country": "Italy",
+      "text": "Hruschka, an army officer living in Italy, is credited with a drum that spins honey out of the comb. The empty combs can then be given back to the bees. The date and details are given in different ways by different sources.",
+      "why": "Bees no longer had to rebuild the wax each time, so much more honey was made.",
+      "sources": [
+        12,
+        0
+      ]
+    },
+    {
+      "year": 1913,
+      "date": "1913",
+      "era": "decode",
+      "art": "molecule",
+      "title": "Invertase helps found enzyme science",
+      "who": "Leonor Michaelis and Maud Menten",
+      "where": "Berlin, Germany",
+      "country": "Germany",
+      "text": "Michaelis and Menten studied how fast the enzyme invertase splits sucrose, and set out the rate law that bears their names. It is the same enzyme honeybees add to nectar.",
+      "why": "It showed in numbers how an enzyme works.",
+      "box": "enzymes",
+      "sources": [
+        30,
+        24
+      ]
+    },
+    {
+      "year": 1937,
+      "date": "1937",
+      "era": "decode",
+      "art": "flask",
+      "title": "An antibacterial 'inhibine' in honey",
+      "who": "Jacob Dold and colleagues",
+      "where": "Germany",
+      "country": "Germany",
+      "text": "Dold's group found that honey stops bacteria from growing even when diluted, and named the substance 'inhibine'. A second finding, about 1963, traced much of it to hydrogen peroxide made by the enzyme glucose oxidase.",
+      "why": "It explained why honey is a safe food and an old wound dressing.",
+      "box": "keeps",
+      "sources": [
+        33,
+        9
+      ]
+    },
+    {
+      "year": 1946,
+      "date": "1946",
+      "era": "decode",
+      "art": "wave",
+      "key": true,
+      "title": "The dance is decoded",
+      "who": "Karl von Frisch",
+      "where": "Brunnwinkl and Graz, Austria",
+      "country": "Austria",
+      "text": "Von Frisch had trained bees to colours and scents since 1914. In the 1940s he showed that a forager's round and waggle dances say how far and in what direction the food lies, and published his results in 1946. Many scientists doubted it for years.",
+      "why": "It was the first known language of an invertebrate used to describe a place.",
+      "box": "dance",
+      "sources": [
+        5,
+        6
+      ]
+    },
+    {
+      "year": 1949,
+      "date": "1949",
+      "era": "decode",
+      "art": "person",
+      "title": "A bee research association",
+      "who": "Eva Crane",
+      "where": "England",
+      "country": "United Kingdom",
+      "text": "Eva Crane, a physicist, founded the Bee Research Association in 1949. She later travelled to over 60 countries and wrote The World History of Beekeeping and Honey Hunting in 1999.",
+      "why": "She gave bee science a home and a world view, at a time when few women led research.",
+      "sources": [
+        25
+      ]
+    },
+    {
+      "year": 1955,
+      "date": "1955",
+      "era": "decode",
+      "art": "compass",
+      "title": "Swarms vote on a new home",
+      "who": "Martin Lindauer",
+      "where": "Munich, Germany",
+      "country": "Germany",
+      "text": "Lindauer, a student of von Frisch, watched swarm scouts dance for several nest sites. Over hours the dancers for the best site win over the others and the swarm moves as one.",
+      "why": "It showed that bees reach a decision by comparing dances, not by following a boss.",
+      "sources": [
+        28
+      ]
+    },
+    {
+      "year": 1967,
+      "date": "1967",
+      "era": "decode",
+      "art": "quill",
+      "title": "The dance language in English",
+      "who": "Karl von Frisch",
+      "where": "Munich, Germany",
+      "country": "Germany",
+      "text": "The English translation of his book 'The Dance Language and Orientation of Bees' brought the work to a wider audience.",
+      "why": "It made the dance a textbook case in animal behaviour.",
+      "sources": [
+        5
+      ]
+    },
+    {
+      "year": 1973,
+      "date": "1973",
+      "era": "decode",
+      "art": "trophy",
+      "key": true,
+      "title": "A Nobel Prize for the bee dance",
+      "who": "Karl von Frisch, Konrad Lorenz and Nikolaas Tinbergen",
+      "where": "Stockholm, Sweden",
+      "country": "Sweden",
+      "text": "The 1973 Nobel Prize in Physiology or Medicine went to the three men for their studies of animal behaviour. Von Frisch's part was the bees' dance and senses.",
+      "why": "It put the dance among the great discoveries of biology.",
+      "box": "dance",
+      "sources": [
+        4,
+        5
+      ]
+    },
+    {
+      "year": 1987,
+      "date": "1987",
+      "era": "now",
+      "art": "cell",
+      "title": "The varroa mite reaches the United States",
+      "who": "Beekeepers and inspectors",
+      "where": "Wisconsin and Florida, United States",
+      "country": "United States",
+      "text": "The mite Varroa destructor, which jumped from the Asian honeybee to the western one in the 20th century, was found in US colonies in 1987. It feeds on bees and spreads viruses, and became the main threat to colonies worldwide.",
+      "why": "Beekeeping now means managing a parasite as well as honey.",
+      "sources": [
+        27,
+        13
+      ]
+    },
+    {
+      "year": 1999,
+      "date": "1999",
+      "era": "now",
+      "art": "compass",
+      "key": true,
+      "title": "The honeycomb conjecture is proved",
+      "who": "Thomas Hales",
+      "where": "University of Michigan, United States",
+      "country": "United States",
+      "text": "Hales proved that regular hexagons divide a plane into equal areas with the least total wall. His paper appeared in 2001. The idea was 1,700 years old.",
+      "why": "It confirmed the bees' shape as the optimum for the problem.",
+      "box": "comb",
+      "sources": [
+        15,
+        7
+      ]
+    },
+    {
+      "year": 2004,
+      "date": "2004",
+      "era": "now",
+      "art": "wave",
+      "title": "Do bees build hexagons, or does wax flow into them?",
+      "who": "Christian Pirk and colleagues",
+      "where": "Pretoria, South Africa, and Würzburg, Germany",
+      "country": "South Africa",
+      "text": "Pirk and colleagues argued that bees build round cells, and that warm, soft wax between them is pulled into hexagons by surface forces. A 2013 study (Karihaloo and colleagues) supported the idea. The question is not closed.",
+      "why": "It suggested that bees need little geometry, as the wax does the work.",
+      "box": "comb",
+      "sources": [
+        29,
+        7
+      ]
+    },
+    {
+      "year": 2005,
+      "date": "2005",
+      "era": "now",
+      "art": "orbit",
+      "key": true,
+      "title": "Radar follows the recruits",
+      "who": "Joseph Riley and colleagues",
+      "where": "Rothamsted, England",
+      "country": "United Kingdom",
+      "text": "Researchers glued tiny radar tags to bees that had followed a dance and tracked their flights. The recruits flew to the place the dance described, which answered those who thought bees just followed smell.",
+      "why": "It confirmed von Frisch's decoding in the field.",
+      "box": "dance",
+      "sources": [
+        10,
+        6
+      ]
+    },
+    {
+      "year": 2006,
+      "date": "2006",
+      "era": "now",
+      "art": "cell",
+      "title": "The honeybee genome is read",
+      "who": "The Honeybee Genome Sequencing Consortium",
+      "where": "Houston, United States, and partners",
+      "country": "United States",
+      "text": "The genome of Apis mellifera was published in Nature in 2006. It is much smaller than expected for an insect with such complex social lives and has few genes for the immune system.",
+      "why": "It gave a new way to ask how a colony works.",
+      "sources": [
+        14,
+        13
+      ]
+    },
+    {
+      "year": 2007,
+      "date": "2006–2007",
+      "era": "now",
+      "art": "wind",
+      "title": "Colonies vanish",
+      "who": "Beekeepers in the United States and Europe",
+      "where": "North America and Europe",
+      "country": "United States",
+      "text": "Beekeepers reported colonies in which most workers had left the hive, a pattern named colony collapse disorder in 2006 to 2007. No single cause was found. Mites, viruses, pesticides and poor food are all blamed in different mixes.",
+      "why": "It made many people ask where their food comes from, and what it costs bees.",
+      "sources": [
+        21,
+        13
+      ]
+    },
+    {
+      "year": 2016,
+      "date": "2016",
+      "era": "now",
+      "art": "earth",
+      "title": "Birds that lead people to honey",
+      "who": "Claire Spottiswoode, Brian and Cassandra Begg, and Yao honey-hunters",
+      "where": "Niassa, Mozambique",
+      "country": "Mozambique",
+      "text": "Greater honeyguides call to people and lead them to wild nests. A study of Yao honey-hunters showed that the hunters have a special call that the birds answer, and that the partnership greatly raised the odds of finding a nest.",
+      "why": "It showed that people and wild animals have worked together for honey for a long time.",
+      "sources": [
+        26,
+        11
+      ]
+    }
+  ],
+  "firsts": [
+    {
+      "label": "Earliest picture of beekeeping",
+      "value": "c. 2450–2400 BCE",
+      "who": "Sun temple of Nyuserre, Egypt"
+    },
+    {
+      "label": "Oldest beeswax residues in pots",
+      "value": "c. 7000 BCE",
+      "who": "Early farmers, Anatolia"
+    },
+    {
+      "label": "Movable-frame hive patented",
+      "value": "1852",
+      "who": "Lorenzo Langstroth, United States"
+    },
+    {
+      "label": "Nobel Prize for the bee dance",
+      "value": "1973",
+      "who": "Karl von Frisch, Austria"
+    }
+  ],
+  "people": [
+    {
+      "name": "Karl von Frisch",
+      "life": "1886 – 1982",
+      "role": "Zoologist",
+      "from": "Austria",
+      "note": "Decoded the waggle dance and shared the 1973 Nobel Prize."
+    },
+    {
+      "name": "Lorenzo Langstroth",
+      "life": "1810 – 1895",
+      "role": "Clergyman and beekeeper",
+      "from": "United States",
+      "note": "Found the bee space and built the hive most of the world still uses."
+    },
+    {
+      "name": "François Huber",
+      "life": "1750 – 1831",
+      "role": "Naturalist",
+      "from": "Switzerland",
+      "note": "Blind from youth, he studied bees with his assistant François Burnens."
+    },
+    {
+      "name": "Jan Swammerdam",
+      "life": "1637 – 1680",
+      "role": "Naturalist",
+      "from": "Netherlands",
+      "note": "Showed with a microscope that the 'king' is a queen."
+    },
+    {
+      "name": "Eva Crane",
+      "life": "1912 – 2007",
+      "role": "Physicist and bee scientist",
+      "from": "United Kingdom",
+      "note": "Founded the Bee Research Association and wrote a world history of beekeeping."
+    },
+    {
+      "name": "Johann Dzierzon",
+      "life": "1811 – 1906",
+      "role": "Priest and beekeeper",
+      "from": "Poland",
+      "note": "Found that drones hatch from unfertilised eggs and built grooved hives."
+    },
+    {
+      "name": "Martin Lindauer",
+      "life": "1918 – 2008",
+      "role": "Zoologist",
+      "from": "Germany",
+      "note": "Showed how swarms choose a new home by comparing dances."
+    },
+    {
+      "name": "Thomas Hales",
+      "life": "born 1958",
+      "role": "Mathematician",
+      "from": "United States",
+      "note": "Proved the honeycomb conjecture in 1999."
+    }
+  ],
+  "series": [],
+  "facts": [
+    "A forager's honey stomach holds about 40 mg of nectar, up to about 70 mg. She weighs about 100 mg.",
+    "To make 1 kg of honey from nectar that is 30% sugar, a colony brings home around 2.7 kg of nectar, tens of thousands of trips and millions of flowers.",
+    "Honey is about 17% water, but so little of it is free that most bacteria cannot grow in it. Its water activity is about 0.5 to 0.65.",
+    "Waggle dancers shake their bodies 13 to 15 times a second, and the run lasts about one second for each kilometre to the flowers.",
+    "Hexagons use about 7% less wall than squares and 22% less than triangles for the same room."
+  ],
+  "sources": [
+    {
+      "title": "History of beekeeping",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_beekeeping"
+    },
+    {
+      "title": "Abu Gorab",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Abu_Gorab"
+    },
+    {
+      "title": "Langstroth hive",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Langstroth_hive"
+    },
+    {
+      "title": "L. L. Langstroth",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/L._L._Langstroth"
+    },
+    {
+      "title": "The Nobel Prize in Physiology or Medicine 1973",
+      "publisher": "Nobel Prize Outreach",
+      "url": "https://www.nobelprize.org/prizes/medicine/1973/summary/"
+    },
+    {
+      "title": "Karl von Frisch",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Karl_von_Frisch"
+    },
+    {
+      "title": "Waggle dance",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Waggle_dance"
+    },
+    {
+      "title": "Honeycomb conjecture",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Honeycomb_conjecture"
+    },
+    {
+      "title": "Widespread exploitation of the honeybee by early Neolithic farmers",
+      "publisher": "Nature (Roffet-Salque et al., 2015)",
+      "url": "https://www.nature.com/articles/nature15757"
+    },
+    {
+      "title": "Honey",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Honey"
+    },
+    {
+      "title": "The flight paths of honeybees recruited by the waggle dance",
+      "publisher": "Nature (Riley et al., 2005)",
+      "url": "https://www.nature.com/articles/nature03526"
+    },
+    {
+      "title": "Honey hunting",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Honey_hunting"
+    },
+    {
+      "title": "Honey extractor",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Honey_extractor"
+    },
+    {
+      "title": "Western honey bee",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Western_honey_bee"
+    },
+    {
+      "title": "Insights into social insects from the genome of the honeybee Apis mellifera",
+      "publisher": "Nature (2006)",
+      "url": "https://www.nature.com/articles/nature05260"
+    },
+    {
+      "title": "The Honeycomb Conjecture",
+      "publisher": "Discrete & Computational Geometry (Hales, 2001)",
+      "url": "https://link.springer.com/article/10.1007/s004540010071"
+    },
+    {
+      "title": "Beeswax",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Beeswax"
+    },
+    {
+      "title": "Johann Dzierzon",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Johann_Dzierzon"
+    },
+    {
+      "title": "François Huber",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Huber"
+    },
+    {
+      "title": "Jan Swammerdam",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Jan_Swammerdam"
+    },
+    {
+      "title": "Meliponiculture",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Meliponiculture"
+    },
+    {
+      "title": "Colony collapse disorder",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Colony_collapse_disorder"
+    },
+    {
+      "title": "Pappus of Alexandria",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pappus_of_Alexandria"
+    },
+    {
+      "title": "History of Animals",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Animals"
+    },
+    {
+      "title": "Invertase",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Invertase"
+    },
+    {
+      "title": "Eva Crane",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Eva_Crane"
+    },
+    {
+      "title": "Greater honeyguide",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Greater_honeyguide"
+    },
+    {
+      "title": "Varroa destructor",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Varroa_destructor"
+    },
+    {
+      "title": "Martin Lindauer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Martin_Lindauer"
+    },
+    {
+      "title": "Honeybee combs: how the circular cells transform into rounded hexagons",
+      "publisher": "Journal of the Royal Society Interface (Karihaloo et al., 2013)",
+      "url": "https://royalsocietypublishing.org/doi/10.1098/rsif.2013.0299"
+    },
+    {
+      "title": "Michaelis–Menten kinetics",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Michaelis%E2%80%93Menten_kinetics"
+    },
+    {
+      "title": "Charles Butler (beekeeper)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Charles_Butler_(beekeeper)"
+    },
+    {
+      "title": "Comb foundation",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Beehive#Comb_foundation"
+    },
+    {
+      "title": "Glucose oxidase",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Glucose_oxidase"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "slug": "honeyclear",
+  "box": 267,
+  "date": "2027-01-08",
+  "title": "HoneyClear",
+  "question": "How do bees make honey?",
+  "hook": "A bee carries a drop of nectar home, and a few days later it is honey that can last for years. Walk through the whole trick in 3D: the flowers, the enzyme, the fanning, the wax hexagons and the dance that tells the others where to go.",
+  "thumbText": "HOW BEES MAKE HONEY",
+  "field": "nature",
+  "minutes": 10,
+  "tags": [
+    "honey",
+    "bees",
+    "nature",
+    "beekeeping",
+    "biology"
+  ],
+  "explainer": [
+    {
+      "title": "Honey is nectar, dried and changed",
+      "text": "A forager brings home a drop of nectar in her honey stomach. The colony turns it into honey in two ways: bees add an enzyme that changes the sugar, and they dry it from about 70% water to about 17%."
+    },
+    {
+      "title": "It takes a crowd",
+      "text": "One kilogram of honey needs around 2 to 4 kg of nectar. At about 40 mg a trip that is tens of thousands of trips and millions of flowers."
+    },
+    {
+      "title": "The enzyme does the chemistry",
+      "text": "Invertase from glands in a worker's head splits sucrose into glucose and fructose. These two sugars stay dissolved at 80% sugar, so the honey stays liquid instead of crystallising out."
+    },
+    {
+      "title": "Fanning and capping",
+      "text": "House bees spread the nectar thin and fan their wings so warm air carries the water out. When it is about 17 to 18% water, they seal the cell with a lid of fresh wax."
+    },
+    {
+      "title": "Why it keeps for years",
+      "text": "Honey is so sugary that few microbes can get at its water. It is also acid, and bee enzymes make a little hydrogen peroxide in it. Add water and it can ferment."
+    },
+    {
+      "title": "Hexagons, dances and hives",
+      "text": "Hexagonal cells use the least wax to hold the most honey. A forager's waggle dance gives the angle and distance to the flowers. And a gap of 6 to 9 mm lets keepers lift frames out without harming the colony."
+    }
+  ],
+  "concepts": [
+    {
+      "term": "Nectar",
+      "def": "The sugary liquid flowers make to pay pollinators. It is mostly water."
+    },
+    {
+      "term": "Honey stomach",
+      "def": "The pouch where a forager carries nectar home, separate from her digestive stomach."
+    },
+    {
+      "term": "Invertase",
+      "def": "The enzyme that splits sucrose into glucose and fructose. Bees add it to nectar."
+    },
+    {
+      "term": "Ripening",
+      "def": "Drying nectar from about 70% water to about 17% by fanning and spreading it thin."
+    },
+    {
+      "term": "Capping",
+      "def": "Sealing a full cell of ripe honey with a lid of fresh beeswax."
+    },
+    {
+      "term": "Water activity",
+      "def": "How much of a food's water is free for microbes to use. Honey's is about 0.5 to 0.65."
+    },
+    {
+      "term": "Honeycomb conjecture",
+      "def": "The claim that hexagons divide a surface into equal areas with the least wall. Proved by Thomas Hales in 1999."
+    },
+    {
+      "term": "Waggle dance",
+      "def": "A forager's figure of eight that gives the others the direction and distance of the flowers."
+    },
+    {
+      "term": "Bee space",
+      "def": "The gap of about 6 to 9 mm that bees keep clear, which frame hives are built to leave."
+    }
+  ],
+  "links": {},
+  "storage": [
+    {
+      "key": "honeyclear.v1",
+      "what": "Which chapters you have opened, your best quiz scores, and sound on or off."
+    }
+  ],
+  "credits": [
+    {
+      "name": "three.js",
+      "license": "MIT",
+      "url": "https://threejs.org"
+    },
+    {
+      "name": "Geist, Instrument Serif",
+      "license": "SIL OFL 1.1",
+      "url": "https://openfontlicense.org"
+    }
+  ],
+  "thumbScene": 2
+}
